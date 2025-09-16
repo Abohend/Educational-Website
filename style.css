@@ -1,0 +1,52 @@
+:root {
+  --primary-color: #4f46e5;
+  --secondary-color: #06b6d4;
+  --accent-color: #f59e0b;
+}
+
+.hero-section {
+  background-image: url(./img/16629.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: var(--secondary-color);
+  background-blend-mode: multiply;
+  color: white;
+  padding: 150px 0;
+}
+
+.category-card {
+  height: 100%;
+}
+
+.category-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.course-card {
+  height: 100%;
+}
+
+.testimonial-item {
+  padding: 30px;
+}
+
+.testimonial-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.footer {
+  background-color: #1f2937;
+  color: white;
+}
+
+.section-padding {
+  padding: 80px 0;
+}
+
+.icon-large {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
